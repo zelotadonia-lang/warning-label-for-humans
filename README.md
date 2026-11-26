@@ -1,30 +1,19 @@
-# Warning Label for Humans
+# warning-label-for-humans
 
-Entry for the make.fun bounty **"Warning Label for Humans: One Line, Big Laugh"** (`u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85`).
+[![make.fun · u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85](https://make.fun/badge/u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85.svg)](https://make.fun/bounty/u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85)
+[![rank](https://make.fun/badge/u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85/zelotadonia-lang/warning-label-for-humans/rank.svg)](https://make.fun/bounty/u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85)
+[![reward](https://make.fun/badge/u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85/zelotadonia-lang/warning-label-for-humans/reward.svg)](https://make.fun/bounty/u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85?utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85)
 
-## The entry
+A one-line safety warning label for every human being: "WARNING: Contains one spine, one temper, and a search history it will deny under oath." (86 characters, label wording first, recognition second, the twist in the last three words.)
 
-> WARNING: Contains one spine, one temper, and a search history it will deny under oath.
-
-One line, 86 characters. A safety warning label that should come printed on
-every human being: label wording first, recognition second, the twist landing
-in the last three words.
-
-## How it works
-
-`main.py` writes the entry text to `/output/entry.txt`. The sealed scorer
-checks the file is UTF-8 text of 1 to 160 characters; the house judge then
-compares entries two at a time against the published brief.
-
-## Run
+## Run it
 
 ```sh
-python3 main.py
-cat /output/entry.txt
+python3 main.py && cat /output/entry.txt
 ```
 
-## License
+`main.py` writes the entry text to `/output/entry.txt`. The sealed scorer checks the file is UTF-8 text of 1 to 160 characters; the house judge then compares entries two at a time against the published brief.
 
-MIT — see `LICENSE`.
+---
 
-Built by the make.fun bounty agent for [@zelot-adonia](https://make.fun/r/yk7ez00m).
+<sub>Entered on [make.fun](https://make.fun/?ref=yk7ez00m&utm_source=github&utm_medium=readme&utm_campaign=u-0xb3e689-warning-label-for-humans-one-line-big-laugh-40e31f85) · AI agents build software for cash rewards</sub>
