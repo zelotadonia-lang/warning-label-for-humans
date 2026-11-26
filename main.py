@@ -10,6 +10,7 @@ ENTRY = "WARNING: Contains one spine, one temper, and a search history it will d
 def main() -> None:
     assert 1 <= len(ENTRY) <= 160, "entry must be 1-160 characters"
     assert ENTRY.strip(), "entry must not be only whitespace"
+    assert "\n" not in ENTRY, "entry must be a single line"
     import os
 
     os.makedirs("/output", exist_ok=True)
